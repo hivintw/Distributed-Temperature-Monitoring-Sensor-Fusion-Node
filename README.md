@@ -33,7 +33,8 @@ Incoming edge telemetry is processed by a customized ThingsBoard Root Rule Chain
 
 ### Root Rule Chain Pipeline
 
-![ThingsBoard Root Rule Chain](docs/images/rule_chain.png)
+![ThingsBoard Root Rule Chain]<img width="1023" height="483" alt="image" src="https://github.com/user-attachments/assets/a029fe9b-1ca9-4806-bf66-75de8869d3dd" />
+
 
 When a `Post telemetry` message arrives from `ESP32Node1`, the rule chain splits execution into spatial interpolation and time-series storage:
 * **Target Coordinate Injection (`Get Target Coordinates`):** Fetches server-side attributes (`ss_target_lat`, `ss_target_lng`) configured via the dashboard input widget and attaches them to message metadata.
@@ -42,15 +43,18 @@ When a `Post telemetry` message arrives from `ESP32Node1`, the rule chain splits
 
 ### Live Telemetry & Dashboard Interfaces
 
-![Device Latest Telemetry](docs/images/latest_telemetry.png)
+![Device Latest Telemetry]<img width="1087" height="788" alt="image" src="https://github.com/user-attachments/assets/2e601b7d-46e6-411d-b38e-5e983df73223" />
+
 
 * **Node Monitoring & Alarming Dashboard:** Displays current temperature readouts, a real-time time-series comparison contrasting raw sensor fluctuations against the stabilized `temp_fused` curve, an active alarm table (e.g., critical overheating events), and a live OpenStreetMap widget tracking `ESP32Node1` via its transmitted GPS coordinates.
 
-  ![Live Monitoring Dashboard](docs/images/dashboard_monitoring.png)
+  ![Live Monitoring Dashboard]<img width="1024" height="458" alt="image" src="https://github.com/user-attachments/assets/bb95fb23-957e-444b-8cc5-b4783ea93078" />
+
 
 * **Spatial Temperature Estimation Dashboard:** Provides interactive server-attribute inputs (`target_lat`, `target_lng`) alongside dedicated gauges and map views to resolve and visualize localized temperature estimates (`idw_temp_estimate`) at arbitrary unmonitored coordinates in real time[cite: 19, 20, 24, 25, 27].
 
-  ![Spatial Estimation Dashboard](docs/images/dashboard_idw.png)
+  ![Spatial Estimation Dashboard]<img width="1024" height="472" alt="image" src="https://github.com/user-attachments/assets/5d7bc243-2cdf-44cb-8f22-4586b68cd08a" />
+
 
 ---
 
